@@ -1,0 +1,40 @@
+{
+  "swaggerDefinition": {
+    "openapi": "3.0.0",
+    "info": {
+      "title": "Todo Daily Task Manager",
+      "version": "1.0.0",
+      "description": "API documentation for managing daily tasks",
+      "contact": {
+        "name": "Pabitra Barik",
+        "email": "pabitra@example.com"
+      }
+    },
+    "servers": [
+      {
+        "url": "http://localhost:5002",
+        "description": "Development server"
+      }
+    ],
+    "components": {
+      "securitySchemes": {
+        "bearerAuth": {
+          "type": "http",
+          "scheme": "bearer",
+          "bearerFormat": "JWT"
+        }
+      }
+    },
+    "tags": [
+      {
+        "name": "Auth",
+        "description": "User authentication endpoints"
+      },
+      {
+        "name": "Users",
+        "description": "User management endpoints"
+      }
+    ]
+  },
+  "apis": ["./app/router/*.ts"]
+}
